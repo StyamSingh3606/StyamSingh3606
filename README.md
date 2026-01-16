@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m currently working on Improving my skills and building data-driven applications using Python and ML.<br>I’m looking to collaborate on Projects related to machine learning, NLP, cloud-based applications, and AI-powered automation.<br>I’m looking for help with Advanced system design, scalable ML deployment, and real-world cloud architecture best practices.<br>I’m currently learning Advanced machine learning techniques, cloud computing on AWS, and building production-ready AI applications.<br>Fun fact I’ve analyzed over 1 million words of cricket commentary and built an AI desktop assistant that handles 100+ interactions per hour.
+Currently working on Improving my skills and building data-driven applications using Python and ML.<br>Looking to collaborate on Projects related to machine learning, NLP, cloud-based applications, and AI-powered automation.<br>I need help with Advanced system design, scalable ML deployment, and real-world cloud architecture best practices.<br>Currently learning Advanced machine learning techniques, cloud computing on AWS, and building production-ready AI applications.<br>I have analyzed over 1 million words of cricket commentary and built an AI desktop assistant that handles 100+ interactions per hour.
 
 
 ## 🌐 Socials:
